@@ -1,0 +1,227 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>About Us</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.6/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <style>
+    body {
+      background-color: #1a1a1a;
+      color: white;
+      font-family:'Cambria, Cochin, Georgia, Times, 'Times New Roman', serif';
+    }
+
+    /* ====== NAV (UPDATED TO MATCH PROJECTS NAV) ====== */
+    .nav-glass{
+      background: rgba(0,0,0,.25);
+      border-bottom: 1px solid rgba(255,255,255,.08);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      transition: background .25s ease, border-color .25s ease;
+    }
+    .nav-solid{
+      background: rgba(0,0,0,.88) !important;
+      border-bottom: 1px solid rgba(255,255,255,.12) !important;
+    }
+    .navbar .nav-link{
+      color: rgba(255,255,255,.86) !important;
+      letter-spacing: .06em;
+      font-size: .88rem;
+      text-transform: uppercase;
+      position: relative;
+      padding: .75rem .85rem;
+      margin-left: 0; /* override old spacing */
+    }
+    .navbar .nav-link:hover{ color: #fff !important; }
+    .navbar .nav-link::after{
+      content:"";
+      position:absolute;
+      left:.85rem;
+      right:.85rem;
+      bottom:.45rem;
+      height:1px;
+      background: rgba(255,255,255,.65);
+      transform: scaleX(0);
+      transform-origin:left;
+      transition: transform .22s ease;
+    }
+    .navbar .nav-link:hover::after{ transform: scaleX(1); }
+
+    .navbar-toggler{ border-color: rgba(255,255,255,.35); }
+    .navbar-toggler:focus{ box-shadow: 0 0 0 .2rem rgba(255,255,255,.15); }
+    .navbar-toggler-icon{
+      background-image: url("data:image/svg+xml;charset=utf8,%3Csvg viewBox='0 0 30 30' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath stroke='rgba%28255, 255, 255, 1%29' stroke-width='2' stroke-linecap='round' stroke-miterlimit='10' d='M4 7h22M4 15h22M4 23h22'/%3E%3C/svg%3E");
+    }
+    /* ====== END NAV ====== */
+
+    .navbar-brand img {
+      height: 50px;
+    }
+
+    .hero-section {
+      background-image: url('images/match.jpg');
+      background-size: cover;
+      background-position: center;
+      height: 15vh;
+      display: flex;
+      align-items: center;
+      justify-content: start;
+      padding-left: 30px;
+      opacity: 0.8;
+    }
+
+    .hero-section h2 {
+      padding: 15px 25px;
+      border-radius: 5px;
+      font-size: 3rem;
+      font-weight: bold;
+      opacity: 0.90;
+    }
+
+    .content-section {
+      padding: 60px 30px;
+      text-align: center;
+    }
+
+    .content-section h5 {
+      font-style: italic;
+      margin-bottom: 20px;
+    }
+
+    .mission-vision {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      font-style: italic;
+      gap: 30px;
+      margin-top: 40px;
+    }
+
+    .mission-vision .card {
+      background-color: #f8f9fa;
+      color: #000;
+      width: 300px;
+      padding: 20px;
+    }
+
+    footer {
+      background-color: #333;
+      padding: 20px 10px;
+      color: #ccc;
+      font-size: 0.9rem;
+    }
+
+    footer a {
+      color: #ccc;
+      text-decoration: none;
+    }
+
+    footer a:hover {
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+
+<!-- NAV (UPDATED) -->
+<nav id="topNav" class="navbar navbar-expand-lg fixed-top nav-glass">
+  <div class="container">
+    <a class="navbar-brand d-flex align-items-center gap-2 text-white text-decoration-none" href="Homepage.html" aria-label="L&F Consultants Home">
+      <img src="images/ChatGPT Image May 27, 2025, 11_58_41 AM.png" alt="L&F Logo" height="42" width="110">
+    </a>
+
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent"
+      aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse justify-content-end" id="navbarSupportedContent">
+      <ul class="navbar-nav align-items-lg-center">
+        <li class="nav-item"><a class="nav-link" href="Homepage.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="projects1.html">Projects</a></li>
+        <li class="nav-item"><a class="nav-link" href="certificates.html">Certificates</a></li>
+        <li class="nav-item"><a class="nav-link" href="aboutus.html">About</a></li>
+        <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<div class="hero-section mt-5">
+  <h2>ABOUT US</h2>
+</div>
+
+<div class="content-section container">
+  <h5>"Translating ideas into reality"</h5>
+  <p>
+    L&F Consultants Ltd. is a Rwandan-based consultancy firm known for delivering high-quality architectural and engineering solutions.
+    With years of experience across diverse sectors—ranging from residential and commercial developments to healthcare, education, and cultural infrastructure—
+    we bring creativity, technical excellence, and precision to every project.
+  </p>
+  <p>
+    Our skilled team includes architects, interior designers, project managers, quantity surveyors, and engineers (civil, structural, electrical, and mechanical).
+    Backed by the latest design software and project management tools, we ensure every detail is handled with care, efficiency, and innovation.
+  </p>
+
+  <div class="mission-vision">
+    <div class="card">
+      <h4>Our Vision</h4>
+      <p>
+        To be recognized for delivering exceptional architectural and engineering services by deeply understanding and exceeding our clients’ needs and expectations.
+      </p>
+    </div>
+    <div class="card">
+      <h4>Our Mission</h4>
+      <p>
+        To be the leading provider of innovative, sustainable, and client-focused architectural and engineering design solutions,
+        setting the standard for excellence in the built environment across Rwanda and the region.
+      </p>
+    </div>
+  </div>
+</div>
+
+<footer class="text-center">
+  <div class="container">
+    <div class="row">
+      <div class="col-md-4">
+        <h6>Information</h6>
+        <p><a href="Homepage.html">Home</a><br><a href="projects1.html">Projects</a><br><a href="certificates.html">Certificates</a><br><a href="#">About Us</a><br><a href="contact.html">Contact Us</a></p>
+      </div>
+      <div class="col-md-4">
+        <h6>Contacts</h6>
+        <p>KG 176, Remera, Gasabo<br>+250 788 519 732<br>kayitareflorent@gmail.com</p>
+      </div>
+      <div class="col-md-4">
+        <h6>Social Media</h6>
+        <p>@L_f_architects<br>Twitter | Facebook | LinkedIn | Pinterest</p>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.6/dist/js/bootstrap.bundle.min.js"></script>
+
+<script>
+  // Navbar becomes solid after scrolling (same behavior as Projects navbar)
+  const nav = document.getElementById('topNav');
+  const onScroll = () => {
+    if (window.scrollY > 20) nav.classList.add('nav-solid');
+    else nav.classList.remove('nav-solid');
+  };
+  document.addEventListener('scroll', onScroll, { passive:true });
+  onScroll();
+
+  // Close mobile nav after clicking a link
+  const navCollapse = document.getElementById('navbarSupportedContent');
+  navCollapse.querySelectorAll('a.nav-link').forEach(a => {
+    a.addEventListener('click', () => {
+      const bsCollapse = bootstrap.Collapse.getInstance(navCollapse);
+      if (bsCollapse) bsCollapse.hide();
+    });
+  });
+</script>
+
+</body>
+</html>
